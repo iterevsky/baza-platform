@@ -1,0 +1,46 @@
+TAP version 13
+# Subtest: manifest identity and asset hashes
+ok 1 - manifest identity and asset hashes
+  ---
+  duration_ms: 25.426348
+  type: 'test'
+  ...
+# Subtest: install, scoped activation, offline navigation and readiness
+ok 2 - install, scoped activation, offline navigation and readiness
+  ---
+  duration_ms: 89.773694
+  type: 'test'
+  ...
+# Subtest: corrupt download cannot install a partial cache
+ok 3 - corrupt download cannot install a partial cache
+  ---
+  duration_ms: 9.779609
+  type: 'test'
+  ...
+# Subtest: catalog separates course status from page sections and retains PWA installation
+ok 4 - catalog separates course status from page sections and retains PWA installation
+  ---
+  duration_ms: 3.502733
+  type: 'test'
+  ...
+# Subtest: failed update preserves previous catalog and Russian cache; success replaces only catalog cache
+ok 5 - failed update preserves previous catalog and Russian cache; success replaces only catalog cache
+  ---
+  duration_ms: 33.508922
+  type: 'test'
+  ...
+# Subtest: update button and online-only recovery are available; active app checks update on resume
+ok 6 - update button and online-only recovery are available; active app checks update on resume
+  ---
+  duration_ms: 6.163099
+  type: 'test'
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 6
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 296.022407
