@@ -25,3 +25,5 @@
 @media(max-width:900px){.wordmark{font-size:min(clamp(3.7rem,17vw,9rem),29cqi)}}
 .hero-copy,.course-content,.about-grid>*{min-width:0}.nav>*{max-width:100%}.hero-foot span,.footer span,.footer a,.stat span,.course-action>*{overflow-wrap:anywhere;min-width:0;max-width:100%}.primary{min-width:0;max-width:100%;overflow-wrap:anywhere}.course-mark svg{max-width:100%}.stat{min-width:0;max-width:100%}.principle>div{min-width:0;overflow-wrap:anywhere}
 .wordmark{line-height:1.4}
+
+.install-panel{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:12px 24px;padding:18px 0;border-bottom:1px solid var(--line)}.install-panel>*{min-width:0;max-width:100%;overflow-wrap:anywhere}.install-panel button{white-space:normal;text-align:left}.install-panel #pwa-help{grid-column:1/-1;color:var(--sub);font-size:.9rem}.install-panel #pwa-help p+p{margin-top:.65em}@media(max-width:600px){.install-panel{grid-template-columns:minmax(0,1fr)}.install-panel button{justify-self:start}}

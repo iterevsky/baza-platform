@@ -5,14 +5,18 @@
 <meta name="description" content="БАЗА. Независимый образовательный проект для самостоятельного системного обучения.">
 <title>БАЗА. | Образовательная платформа</title>
 
+<meta name="theme-color" content="#242421">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
-<script src="config.js" defer></script><script src="app.js" defer></script>
+<script src="config.js" defer></script><script src="app.js" defer></script><script src="pwa.js" defer></script>
 
 
 </head>
 <body><a class="skip" href="#main">К содержанию</a><div class="shell" id="top">
 <header class="mast"><a class="brand" href="#top" aria-label="БАЗА. На главную">БАЗА.</a><nav class="nav" aria-label="Основная навигация"><a href="#courses">Курсы</a><a href="#about">О проекте</a><button type="button" class="theme" id="theme" aria-pressed="false">Тёмная тема</button></nav></header>
+<section class="install-panel" aria-label="Установка БАЗЫ"><div><strong>БАЗА. на вашем устройстве</strong><p id="pwa-status" class="small" role="status">Каталог можно добавить на главный экран.</p></div><button type="button" id="pwa-install" aria-expanded="false" aria-controls="pwa-help">Установить БАЗУ.</button><div id="pwa-help" hidden><p><b>Android:</b> откройте меню браузера ⋮ и выберите «Установить приложение» или «Добавить на главный экран».</p><p><b>iPhone / iPad:</b> откройте сайт в Safari, нажмите «Поделиться», затем «На экран Домой». Если доступен переключатель «Открыть как веб-приложение», включите его.</p><p>Каталог доступен автономно после первой успешной загрузки. Каждый курс устанавливается и загружается отдельно.</p></div></section>
 <main id="main" tabindex="-1">
 <section class="hero" aria-labelledby="title"><p class="eyebrow">Независимый образовательный проект</p><div class="hero-grid"><h1 class="wordmark" id="title">БАЗА.</h1><div class="hero-copy"><p class="lead">Базируем.</p><p class="intro">Системное образование для тех, кто хочет не только знать, но и понимать, применять и объяснять.</p><a class="primary" href="#courses">Выбрать курс <span aria-hidden="true">↘</span></a></div></div><div class="hero-foot" aria-hidden="true"><span>01 / НЕЗАВИСИМОЕ ОБРАЗОВАНИЕ</span><span class="checkstrip"></span><span>ПОНИМАТЬ · ПРИМЕНЯТЬ · ОБЪЯСНЯТЬ</span></div></section>
 <section id="courses" class="section" aria-labelledby="course-title"><div class="section-head"><div><p class="eyebrow">01 / Каталог</p><h2 id="course-title">Курсы</h2></div><p class="section-note">Каждая дисциплина — самостоятельная образовательная среда со своей программой и методикой.</p></div>
@@ -22,5 +26,5 @@
 </section>
 <section class="section" id="about" aria-labelledby="about-title"><div class="about-grid"><div><p class="eyebrow">02 / О проекте</p><h2 id="about-title">Образование<br>с фундаментом.</h2></div><div class="about-copy"><p>БАЗА. создаётся для самостоятельного системного обучения. В основе проекта — стремление соединить фундаментальную теорию, практику и самостоятельное мышление.</p><p>Курсы развиваются независимо. Их программы, инструменты и оформление определяются особенностями каждой дисциплины.</p><div class="principles"><div class="principle"><span class="eyebrow">I.</span><div><strong>Понимание важнее запоминания.</strong><p>Изучать закономерности, а не только готовые ответы.</p></div></div><div class="principle"><span class="eyebrow">II.</span><div><strong>Образование должно быть системным.</strong><p>Видеть связи между знаниями и применять их на практике.</p></div></div><div class="principle"><span class="eyebrow">III.</span><div><strong>Знание необходимо уметь объяснять и защищать.</strong><p>Обосновывать выводы, проверять и пересматривать их.</p></div></div><div class="principle"><span class="eyebrow">IV.</span><div><strong>ИИ усиливает мышление, а не заменяет его.</strong><p>Использовать технологии для развития самостоятельности.</p></div></div></div></div></div></section>
 <section class="section" aria-labelledby="contact-title"><div class="about-grid"><div><p class="eyebrow">03 / Обратная связь</p><h2 id="contact-title">От автора.</h2></div><div class="about-copy"><p>Независимый проект, созданный одним человеком при участии искусственного интеллекта. Материалы могут содержать неточности. Замечания и предложения помогают развивать БАЗУ.</p><p><a href="https://t.me/iterevsky_kochetov">Написать в Telegram ↗</a></p></div></div></section>
-</main><footer class="footer"><span>БАЗА. / Базируем.</span><span>Каталог · v0.3.0</span><a href="#top">Наверх ↑</a></footer>
+</main><footer class="footer"><span>БАЗА. / Базируем.</span><span>Каталог · v0.3.1</span><a href="#top">Наверх ↑</a></footer>
 </div></body></html>
