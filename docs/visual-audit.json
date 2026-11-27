@@ -1,0 +1,2054 @@
+{
+  "states": [
+    {
+      "width": 320,
+      "height": 568,
+      "text_scale": 100,
+      "theme": "light",
+      "configured": false,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "text_scale": 100,
+      "theme": "dark",
+      "configured": false,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "text_scale": 200,
+      "theme": "light",
+      "configured": false,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "text_scale": 200,
+      "theme": "dark",
+      "configured": false,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "text_scale": 100,
+      "theme": "light",
+      "configured": false,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "text_scale": 100,
+      "theme": "dark",
+      "configured": false,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "text_scale": 200,
+      "theme": "light",
+      "configured": false,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "text_scale": 200,
+      "theme": "dark",
+      "configured": false,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 375,
+      "height": 667,
+      "text_scale": 100,
+      "theme": "light",
+      "configured": false,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 375,
+      "height": 667,
+      "text_scale": 100,
+      "theme": "dark",
+      "configured": false,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 375,
+      "height": 667,
+      "text_scale": 200,
+      "theme": "light",
+      "configured": false,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 375,
+      "height": 667,
+      "text_scale": 200,
+      "theme": "dark",
+      "configured": false,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "text_scale": 100,
+      "theme": "light",
+      "configured": false,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "text_scale": 100,
+      "theme": "dark",
+      "configured": false,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "text_scale": 200,
+      "theme": "light",
+      "configured": false,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "text_scale": 200,
+      "theme": "dark",
+      "configured": false,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 414,
+      "height": 896,
+      "text_scale": 100,
+      "theme": "light",
+      "configured": false,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 414,
+      "height": 896,
+      "text_scale": 100,
+      "theme": "dark",
+      "configured": false,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 414,
+      "height": 896,
+      "text_scale": 200,
+      "theme": "light",
+      "configured": false,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 414,
+      "height": 896,
+      "text_scale": 200,
+      "theme": "dark",
+      "configured": false,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 568,
+      "height": 320,
+      "text_scale": 100,
+      "theme": "light",
+      "configured": false,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 568,
+      "height": 320,
+      "text_scale": 100,
+      "theme": "dark",
+      "configured": false,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 568,
+      "height": 320,
+      "text_scale": 200,
+      "theme": "light",
+      "configured": false,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 568,
+      "height": 320,
+      "text_scale": 200,
+      "theme": "dark",
+      "configured": false,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 699,
+      "height": 800,
+      "text_scale": 100,
+      "theme": "light",
+      "configured": false,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 699,
+      "height": 800,
+      "text_scale": 100,
+      "theme": "dark",
+      "configured": false,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 699,
+      "height": 800,
+      "text_scale": 200,
+      "theme": "light",
+      "configured": false,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 699,
+      "height": 800,
+      "text_scale": 200,
+      "theme": "dark",
+      "configured": false,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 700,
+      "height": 800,
+      "text_scale": 100,
+      "theme": "light",
+      "configured": false,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 700,
+      "height": 800,
+      "text_scale": 100,
+      "theme": "dark",
+      "configured": false,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 700,
+      "height": 800,
+      "text_scale": 200,
+      "theme": "light",
+      "configured": false,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 700,
+      "height": 800,
+      "text_scale": 200,
+      "theme": "dark",
+      "configured": false,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 701,
+      "height": 800,
+      "text_scale": 100,
+      "theme": "light",
+      "configured": false,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 701,
+      "height": 800,
+      "text_scale": 100,
+      "theme": "dark",
+      "configured": false,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 701,
+      "height": 800,
+      "text_scale": 200,
+      "theme": "light",
+      "configured": false,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 701,
+      "height": 800,
+      "text_scale": 200,
+      "theme": "dark",
+      "configured": false,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "text_scale": 100,
+      "theme": "light",
+      "configured": false,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "text_scale": 100,
+      "theme": "dark",
+      "configured": false,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "text_scale": 200,
+      "theme": "light",
+      "configured": false,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "text_scale": 200,
+      "theme": "dark",
+      "configured": false,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 899,
+      "height": 800,
+      "text_scale": 100,
+      "theme": "light",
+      "configured": false,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 899,
+      "height": 800,
+      "text_scale": 100,
+      "theme": "dark",
+      "configured": false,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 899,
+      "height": 800,
+      "text_scale": 200,
+      "theme": "light",
+      "configured": false,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 899,
+      "height": 800,
+      "text_scale": 200,
+      "theme": "dark",
+      "configured": false,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 900,
+      "height": 800,
+      "text_scale": 100,
+      "theme": "light",
+      "configured": false,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 900,
+      "height": 800,
+      "text_scale": 100,
+      "theme": "dark",
+      "configured": false,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 900,
+      "height": 800,
+      "text_scale": 200,
+      "theme": "light",
+      "configured": false,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 900,
+      "height": 800,
+      "text_scale": 200,
+      "theme": "dark",
+      "configured": false,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 901,
+      "height": 800,
+      "text_scale": 100,
+      "theme": "light",
+      "configured": false,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 901,
+      "height": 800,
+      "text_scale": 100,
+      "theme": "dark",
+      "configured": false,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 901,
+      "height": 800,
+      "text_scale": 200,
+      "theme": "light",
+      "configured": false,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 901,
+      "height": 800,
+      "text_scale": 200,
+      "theme": "dark",
+      "configured": false,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "text_scale": 100,
+      "theme": "light",
+      "configured": false,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "text_scale": 100,
+      "theme": "dark",
+      "configured": false,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "text_scale": 200,
+      "theme": "light",
+      "configured": false,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "text_scale": 200,
+      "theme": "dark",
+      "configured": false,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "text_scale": 100,
+      "theme": "light",
+      "configured": false,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "text_scale": 100,
+      "theme": "dark",
+      "configured": false,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "text_scale": 200,
+      "theme": "light",
+      "configured": false,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "text_scale": 200,
+      "theme": "dark",
+      "configured": false,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "text_scale": 100,
+      "theme": "light",
+      "configured": false,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "text_scale": 100,
+      "theme": "dark",
+      "configured": false,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "text_scale": 200,
+      "theme": "light",
+      "configured": false,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "text_scale": 200,
+      "theme": "dark",
+      "configured": false,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "text_scale": 100,
+      "theme": "light",
+      "configured": false,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "text_scale": 100,
+      "theme": "dark",
+      "configured": false,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "text_scale": 200,
+      "theme": "light",
+      "configured": false,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "text_scale": 200,
+      "theme": "dark",
+      "configured": false,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "text_scale": 100,
+      "theme": "light",
+      "configured": true,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "text_scale": 100,
+      "theme": "dark",
+      "configured": true,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "text_scale": 200,
+      "theme": "light",
+      "configured": true,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "text_scale": 200,
+      "theme": "dark",
+      "configured": true,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "text_scale": 100,
+      "theme": "light",
+      "configured": true,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "text_scale": 100,
+      "theme": "dark",
+      "configured": true,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "text_scale": 200,
+      "theme": "light",
+      "configured": true,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "text_scale": 200,
+      "theme": "dark",
+      "configured": true,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 375,
+      "height": 667,
+      "text_scale": 100,
+      "theme": "light",
+      "configured": true,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 375,
+      "height": 667,
+      "text_scale": 100,
+      "theme": "dark",
+      "configured": true,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 375,
+      "height": 667,
+      "text_scale": 200,
+      "theme": "light",
+      "configured": true,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 375,
+      "height": 667,
+      "text_scale": 200,
+      "theme": "dark",
+      "configured": true,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "text_scale": 100,
+      "theme": "light",
+      "configured": true,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "text_scale": 100,
+      "theme": "dark",
+      "configured": true,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "text_scale": 200,
+      "theme": "light",
+      "configured": true,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "text_scale": 200,
+      "theme": "dark",
+      "configured": true,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 414,
+      "height": 896,
+      "text_scale": 100,
+      "theme": "light",
+      "configured": true,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 414,
+      "height": 896,
+      "text_scale": 100,
+      "theme": "dark",
+      "configured": true,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 414,
+      "height": 896,
+      "text_scale": 200,
+      "theme": "light",
+      "configured": true,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 414,
+      "height": 896,
+      "text_scale": 200,
+      "theme": "dark",
+      "configured": true,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 568,
+      "height": 320,
+      "text_scale": 100,
+      "theme": "light",
+      "configured": true,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 568,
+      "height": 320,
+      "text_scale": 100,
+      "theme": "dark",
+      "configured": true,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 568,
+      "height": 320,
+      "text_scale": 200,
+      "theme": "light",
+      "configured": true,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 568,
+      "height": 320,
+      "text_scale": 200,
+      "theme": "dark",
+      "configured": true,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 699,
+      "height": 800,
+      "text_scale": 100,
+      "theme": "light",
+      "configured": true,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 699,
+      "height": 800,
+      "text_scale": 100,
+      "theme": "dark",
+      "configured": true,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 699,
+      "height": 800,
+      "text_scale": 200,
+      "theme": "light",
+      "configured": true,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 699,
+      "height": 800,
+      "text_scale": 200,
+      "theme": "dark",
+      "configured": true,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 700,
+      "height": 800,
+      "text_scale": 100,
+      "theme": "light",
+      "configured": true,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 700,
+      "height": 800,
+      "text_scale": 100,
+      "theme": "dark",
+      "configured": true,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 700,
+      "height": 800,
+      "text_scale": 200,
+      "theme": "light",
+      "configured": true,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 700,
+      "height": 800,
+      "text_scale": 200,
+      "theme": "dark",
+      "configured": true,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 701,
+      "height": 800,
+      "text_scale": 100,
+      "theme": "light",
+      "configured": true,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 701,
+      "height": 800,
+      "text_scale": 100,
+      "theme": "dark",
+      "configured": true,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 701,
+      "height": 800,
+      "text_scale": 200,
+      "theme": "light",
+      "configured": true,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 701,
+      "height": 800,
+      "text_scale": 200,
+      "theme": "dark",
+      "configured": true,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "text_scale": 100,
+      "theme": "light",
+      "configured": true,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "text_scale": 100,
+      "theme": "dark",
+      "configured": true,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "text_scale": 200,
+      "theme": "light",
+      "configured": true,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "text_scale": 200,
+      "theme": "dark",
+      "configured": true,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 899,
+      "height": 800,
+      "text_scale": 100,
+      "theme": "light",
+      "configured": true,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 899,
+      "height": 800,
+      "text_scale": 100,
+      "theme": "dark",
+      "configured": true,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 899,
+      "height": 800,
+      "text_scale": 200,
+      "theme": "light",
+      "configured": true,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 899,
+      "height": 800,
+      "text_scale": 200,
+      "theme": "dark",
+      "configured": true,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 900,
+      "height": 800,
+      "text_scale": 100,
+      "theme": "light",
+      "configured": true,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 900,
+      "height": 800,
+      "text_scale": 100,
+      "theme": "dark",
+      "configured": true,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 900,
+      "height": 800,
+      "text_scale": 200,
+      "theme": "light",
+      "configured": true,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 900,
+      "height": 800,
+      "text_scale": 200,
+      "theme": "dark",
+      "configured": true,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 901,
+      "height": 800,
+      "text_scale": 100,
+      "theme": "light",
+      "configured": true,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 901,
+      "height": 800,
+      "text_scale": 100,
+      "theme": "dark",
+      "configured": true,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 901,
+      "height": 800,
+      "text_scale": 200,
+      "theme": "light",
+      "configured": true,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 901,
+      "height": 800,
+      "text_scale": 200,
+      "theme": "dark",
+      "configured": true,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "text_scale": 100,
+      "theme": "light",
+      "configured": true,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "text_scale": 100,
+      "theme": "dark",
+      "configured": true,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "text_scale": 200,
+      "theme": "light",
+      "configured": true,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "text_scale": 200,
+      "theme": "dark",
+      "configured": true,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "text_scale": 100,
+      "theme": "light",
+      "configured": true,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "text_scale": 100,
+      "theme": "dark",
+      "configured": true,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "text_scale": 200,
+      "theme": "light",
+      "configured": true,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "text_scale": 200,
+      "theme": "dark",
+      "configured": true,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "text_scale": 100,
+      "theme": "light",
+      "configured": true,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "text_scale": 100,
+      "theme": "dark",
+      "configured": true,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "text_scale": 200,
+      "theme": "light",
+      "configured": true,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "text_scale": 200,
+      "theme": "dark",
+      "configured": true,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "text_scale": 100,
+      "theme": "light",
+      "configured": true,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "text_scale": 100,
+      "theme": "dark",
+      "configured": true,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "text_scale": 200,
+      "theme": "light",
+      "configured": true,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "text_scale": 200,
+      "theme": "dark",
+      "configured": true,
+      "overflow": 0,
+      "outside": [],
+      "overlaps": [],
+      "bounds": [],
+      "svg": [
+        true
+      ],
+      "errors": []
+    }
+  ],
+  "behavior": [
+    "theme toggles (storage persistence not tested)",
+    "catalog link points to existing section",
+    "configured link: accepted https://example.com/course/",
+    "configured link: rejected/empty javascript:alert(1)",
+    "configured link: rejected/empty http://example.com/",
+    "configured link: rejected/empty https://user:password@example.com/",
+    "configured link: rejected/empty "
+  ],
+  "failures": 0
+}
